@@ -7,11 +7,11 @@ layout: default
 
 # [maɪ̯kl̩ heɪ̯z]
 
-I'm a PhD student in the Department of Linguistics at the University of Illinois Urbana-Champaign. I'm interested in Phonology, poetry, Basque, and history.
+I'm a PhD student in the Department of Linguistics at the University of Illinois Urbana-Champaign. I'm interested in phonology, poetry, Basque, and history.
 
 ## Writing
 - **Quantifying Aspiration in Zuberoan Basque**. With José Ignacio Hualde. _Anuario del Seminario de Filología Vasca "Julio de Urquijo"_ ([ASJU](https://ojs.ehu.eus/index.php/ASJU/article/view/28076)). (September 2026)
-- **Computing Rhyme: A Tier-Based Strictly Local Approach to Poetic Rhyme as Harmony**. With Scott Nelson, for _Glossa_. (In peer review)
+- **Computing rhyme: a tier-based strictly local theory of rhyme**. With Scott Nelson, for _Glossa_. (Revisions round 1)
 - **_Raddoppiamento Sintattico_ and related sandhi in Logical Phonology** ([lingbuzz](https://ling.auf.net/lingbuzz/009911)). (In progress)
 - **Slant rhyme in _bertsolaritza_** ([OSF](https://osf.io/y3aeb/wiki?wiki=)). (In progress).
 - **Sounds, the same but different: A Tier-Based Strictly Local Unification of English Rhyme and Chinese Tonal Contrast in Poetry**. (In progress)
