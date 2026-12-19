@@ -24,4 +24,4 @@ I'm a PhD student in the Department of Linguistics at the University of Illinois
 - **Tell it to me straight: Refusals in comparative pragmatics**. Talk at _Pragmatics and Language Learning_ (PLL), Indiana University. November 2024.
 
 ## Alphabetter app for IPA input
-I built a free app for macOS. Check it out on [GitHub](https://github.com/mikhael2/alphabetter-mac).
+Transcibe much? Check out my app on [GitHub](https://github.com/mikhael2/alphabetter-mac).
