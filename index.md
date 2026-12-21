@@ -13,7 +13,7 @@ I'm a PhD student in the Department of Linguistics at the University of Illinois
 - **Quantifying Aspiration in Zuberoan Basque**. With José Ignacio Hualde. _Anuario del Seminario de Filología Vasca "Julio de Urquijo"_ ([ASJU](https://ojs.ehu.eus/index.php/ASJU/article/view/28076)). (September 2026)
 - **Computing rhyme: a tier-based strictly local theory of rhyme**. With Scott Nelson, for _Glossa_. (Revisions round 1)
 - **_Raddoppiamento Sintattico_ and related sandhi in Logical Phonology** ([lingbuzz](https://ling.auf.net/lingbuzz/009911)). (In progress)
-- **Slant rhyme in _bertsolaritza_** ([OSF](https://osf.io/y3aeb/wiki?wiki=)). (In progress).
+- **Slant rhyme in _bertsolaritza_** ([OSF embargo](https://osf.io/y3aeb/wiki?wiki=)). (In progress).
 - **Sounds, the same but different: A Tier-Based Strictly Local Unification of English Rhyme and Chinese Tonal Contrast in Poetry**. (In progress)
 
 ## Presenting
